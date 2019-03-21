@@ -12,6 +12,10 @@ påbörjade av sidan.
 jag använde mig av skissen i figma för mått och färger medans jag bygger upp och struktureras sidan.
 börjat med mobil.
 nästa gång sak jag fortsätta bygga upp bas strukturen så att jag sen kan början finpilla lite.
+
+19/03/21
+idag har jag stavat fel och saker har inre funkat genom att classeran heter olika i css och Html så allt jag skriv i css hade ingen påverkan... 
+jag har nästan gjort klart sida 1/ main page...
  
 
  
