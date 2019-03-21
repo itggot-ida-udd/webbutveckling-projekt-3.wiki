@@ -16,6 +16,8 @@ nästa gång sak jag fortsätta bygga upp bas strukturen så att jag sen kan bö
 19/03/21
 idag har jag stavat fel och saker har inre funkat genom att classeran heter olika i css och Html så allt jag skriv i css hade ingen påverkan... 
 jag har nästan gjort klart sida 1/ main page...
- 
+ jag har även kagt in en font så att min sida är snyggare en skissen i figma: 
+<!-- https://www.figma.com/file/RS2q9jOpVn7pMWSncFPA66iQ/webbshop?node-id=0%3A1 -->
+<!-- link till skisser -->
 
  
