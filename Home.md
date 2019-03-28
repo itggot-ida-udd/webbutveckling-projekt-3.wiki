@@ -45,4 +45,6 @@ produkt sidor till några produkter!
 gör allt till desktop
 
 fixa bilder(i psd mask) och roligt content
+
+kunna gör så amn kan skriva i sökfönstret.
  
